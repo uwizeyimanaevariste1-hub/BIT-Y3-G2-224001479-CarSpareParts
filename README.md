@@ -246,6 +246,13 @@ The application uses an organized folder structure:
 - public/assets/ – CSS, JavaScript and images.
 - tests/ – Project testing documentation and test files.
 
+
+## Project Demonstration Video
+
+The demonstration video shows the main features of the Online Car Spare Parts Store, including customer registration, product search, shopping cart, checkout, and administrator management.
+
+[Watch Project Demonstration Video]https://drive.google.com/file/d/18On6YMCSSTZE7IXHd3-beI9Q9FlIop1b/view?usp=sharing
+
 ## 11. Conclusion
 
 The Online Car Spare Parts Store demonstrates the practical application of web programming concepts, including frontend development, server-side programming, database management, asynchronous communication and web security.
